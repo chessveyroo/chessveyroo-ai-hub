@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>ChessVeyroo AI Hub</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">♟</div><div><b>ChessVeyroo AI Hub</b><small>Your creator command center</small></div></div>
+  <span class="status"><i></i> Prototype</span>
+</header>
+<main>
+  <section class="welcome">
+    <p class="eyebrow">ONE BRAIN · MANY TOOLS</p>
+    <h1>Hello, Creator 👋</h1>
+    <p>Your central AI workspace for ideas, editing, thumbnails and channel growth.</p>
+    <button class="primary" id="chatFocus">Talk to your AI</button>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>Your workspaces</h2><p>One AI brain routes work to connected tools.</p></div></div>
+    <div class="cards">
+      <button class="workspace" data-module="ideas"><span class="emoji">💡</span><b>Video Ideas</b><small>Research topics, hooks and scripts</small><span class="arrow">Open →</span></button>
+      <button class="workspace" data-module="edit"><span class="emoji">✂️</span><b>Edit My Video</b><small>Captions, cuts, music and export</small><span class="arrow">Open →</span></button>
+      <button class="workspace" data-module="thumbnail"><span class="emoji">🎨</span><b>Thumbnail Maker</b><small>Concepts, images and layouts</small><span class="arrow">Open →</span></button>
+      <button class="workspace" data-module="growth"><span class="emoji">📈</span><b>Channel Growth</b><small>SEO, analytics and performance</small><span class="arrow">Open →</span></button>
+    </div>
+  </section>
+
+  <section class="section panel" id="workspacePanel" hidden>
+    <div class="section-head"><div><p class="eyebrow">WORKSPACE</p><h2 id="workspaceTitle">Video Ideas</h2><p id="workspaceDesc"></p></div><button class="quiet" id="closePanel">Close</button></div>
+    <div id="workspaceTools" class="tool-list"></div>
+    <p class="hint">Connectors are placeholders in this first prototype. Real connections need each provider's official API/OAuth setup.</p>
+  </section>
+
+  <section class="section panel">
+    <div class="section-head"><div><p class="eyebrow">CENTRAL AI</p><h2>Ask your AI Manager</h2><p>One request can be routed to the right tools once integrations are configured.</p></div></div>
+    <div class="chatbox">
+      <div class="message bot">Hi! I’m your AI Hub. Tell me what you want to create. The AI connection will be enabled in the next setup step.</div>
+      <div class="quick">
+        <button class="chip" data-prompt="Give me 5 international chess Shorts ideas.">5 Shorts ideas</button>
+        <button class="chip" data-prompt="Make an editing plan for my uploaded video.">Edit plan</button>
+        <button class="chip" data-prompt="Create an English title and description.">YouTube SEO</button>
+      </div>
+      <form id="chatForm"><input id="chatInput" placeholder="Type your task…" autocomplete="off"><button class="primary" type="submit">Send</button></form>
+      <p class="hint" id="chatNote">Demo mode: messages stay on this screen. No AI API is connected yet.</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="section-head"><div><p class="eyebrow">INTEGRATIONS</p><h2>Connected tools</h2><p>Choose tools for each job. We’ll connect them one by one.</p></div><span class="count" id="connectedCount">0 connected</span></div>
+    <div class="tool-list" id="allTools"></div>
+  </section>
+
+  <section class="section approval">
+    <div><p class="eyebrow">YOUR CONTROL</p><h2>Publishing approval</h2><p>Publishing stays locked until you approve each upload.</p></div>
+    <div class="approval-pill">🔒 Approval required</div>
+  </section>
+</main>
+<nav class="bottom">
+  <a href="#top" class="active">⌂<small>Home</small></a>
+  <a href="#workspacePanel">▦<small>Workspaces</small></a>
+  <a href="#allTools">⧉<small>Connect</small></a>
+  <a href="#chatFocus">✦<small>AI Brain</small></a>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
